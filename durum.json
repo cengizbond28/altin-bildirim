@@ -3,9 +3,10 @@
  "ref_zaman": "04.12 19:19",
  "gun": "2026-12-04",
  "gun_acilis": 3655.2,
- "sert": 0,
+ "sert": 1,
  "sayac": {
-  "normal": 13
+  "normal": 13,
+  "sert": 1
  },
  "kalp": "2026-H49"
 }
